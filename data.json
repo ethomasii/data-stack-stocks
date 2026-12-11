@@ -1,0 +1,618 @@
+{
+  "title": "Data & AI Infrastructure Watch: AMZN, DDOG, GOOGL, MDB, MSFT, SNOW",
+  "subtitle": "Based on supplied research rows updated 2026-12-11. Analysis only, not investment advice.",
+  "summary": "All six names closed lower on the latest session, from -2.97% (AMZN) to -5.64% (DDOG), so the move looks sector-wide and not specific to one company. The supplied news points to continued AI-driven demand for data platforms, databases and cloud capacity (Snowflake and MongoDB beat-and-raise coverage, Datadog's CFO on cloud demand). Investors still appear worried about AI spending, guidance and valuation. Only MSFT carries a bearish technical signal (breakdown), and none of the results came from sec.gov, so no filings could be cited.",
+  "headline_metrics": [
+    {
+      "label": "AMZN close",
+      "value": "$249.89",
+      "delta": "-2.97%",
+      "tone": "neutral"
+    },
+    {
+      "label": "DDOG close",
+      "value": "$174.41",
+      "delta": "-5.64%",
+      "tone": "neutral"
+    },
+    {
+      "label": "GOOGL close",
+      "value": "$271.98",
+      "delta": "-3.74%",
+      "tone": "neutral"
+    },
+    {
+      "label": "MDB close",
+      "value": "$260.00",
+      "delta": "-3.93%",
+      "tone": "neutral"
+    },
+    {
+      "label": "MSFT close",
+      "value": "$441.60",
+      "delta": "-3.56%",
+      "tone": "neutral"
+    },
+    {
+      "label": "SNOW close",
+      "value": "$279.39",
+      "delta": "-4.40%",
+      "tone": "neutral"
+    }
+  ],
+  "items": [
+    {
+      "key": "AMZN",
+      "title": "Amazon.com, Inc.",
+      "subtitle": "Close $249.89 (-2.97%) | Signal: neutral",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "summary": "AMZN slipped about 3% with a neutral signal, and the supplied results contained little company-specific news.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "AMZN closed at $249.89, down 2.97% on the session, with a neutral signal and no chart pattern flagged.",
+            "Two-year price stats show a high close of $284.02, a low of $167.32, an average of $230.85 and a total return of 8.53%.",
+            "The results were mostly third-party filing-index pages, and no fresh headlines or analyst ratings for AMZN were returned."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "The supplied data has no AMZN-specific AI or cloud headline, so any read-through is an inference. As a hyperscaler, Amazon's cloud capacity is a supplier to, and a competitor of, Snowflake/Databricks-style platforms, so demand for warehouses, databases and GPU capacity feeds both its own services and those platforms. The neutral signal and the mild decline give no clear evidence of a change in that dynamic.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for AMZN. Third-party aggregator pages were not counted.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for AMZN",
+          "url": "https://finance.yahoo.com/quote/AMZN/"
+        },
+        {
+          "title": "AMZN SEC Filings - StockMarketRanks",
+          "url": "https://stockmarketranks.com/stocks/AMZN/sec-filings"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "249.89",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-2.97%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "44.55",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "257.35",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "256.41",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "248.41",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "196.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "287.20",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "neutral",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "DDOG",
+      "title": "Datadog, Inc.",
+      "subtitle": "Close $174.41 (-5.64%) | Signal: neutral",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "summary": "DDOG had the sharpest decline of the group, and the headlines show strong cloud demand alongside guidance and AI-spending worries.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "DDOG closed at $174.41, down 5.64%, with a neutral signal. WSJ listed a $175.00-$195.22 day range and a 52-week range of $98.01-$300.68 as of Dec 8.",
+            "Yahoo Finance headlines include 'Datadog Has Lost 36% Since September. Its Q4 Guide Points to 25% Growth', 'Datadog (DDOG) Cuts Guidance, Is The Stock Still A Bargain?' and 'Datadog CFO Sees Cloud Demand Fueling Growth Despite AI Spending Fears'.",
+            "A Yahoo Finance snippet shows an Investment Rating of BUY with a $210 target price."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "The CFO's comments on cloud demand suggest that growing cloud and AI workloads are still driving demand for observability tooling. The guidance-cut headline and the share-price decline show that investors are sensitive to growth and spending expectations. For Snowflake/Databricks-style platforms, observability is an adjacent budget line, so it competes for the same infrastructure spending.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for DDOG. The other SEC-filing pages in the results were for unrelated companies.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for DDOG",
+          "url": "https://finance.yahoo.com/quote/DDOG/"
+        },
+        {
+          "title": "Datadog, Inc. (DDOG) - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/DDOG"
+        },
+        {
+          "title": "Datadog latest news - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/DDOG/latest-news"
+        },
+        {
+          "title": "Datadog Inc. Cl A - WSJ",
+          "url": "https://www.wsj.com/market-data/stock/ddog"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "174.41",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-5.64%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "42.72",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "174.98",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "219.58",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "206.36",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "98.01",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "300.68",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "neutral",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "GOOGL",
+      "title": "Alphabet Inc.",
+      "subtitle": "Close $271.98 (-3.74%) | Signal: neutral",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "summary": "GOOGL fell about 3.7% with a neutral signal, and the supplied analyst reference was JP Morgan's Overweight rating.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "GOOGL closed at $271.98, down 3.74% on Dec 10. The pre-market price was $279.49 and the 52-week high is $408.61.",
+            "Yahoo Finance lists JP Morgan's latest rating on Alphabet as Overweight. The price-target figures in the snippet are ambiguous, so none are cited here.",
+            "Two-year stats show a total return of 40.12%, an average close of $267.59 and a non-diluted market cap of about $3.47 trillion."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "The results contain no GOOGL-specific AI or cloud headlines, so the read-through is an inference. Alphabet's cloud and AI capacity is a supplier to, and a competitor of, independent data platforms. The two-year return and the Overweight rating show the market is still pricing in AI-related demand, while the one-day fall fits the sector-wide decline.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for GOOGL. The Yahoo Finance filing pages in the results were for other companies or were not on sec.gov.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for GOOGL",
+          "url": "https://finance.yahoo.com/quote/GOOGL/"
+        },
+        {
+          "title": "Alphabet Inc. (GOOGL) - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GOOGL"
+        },
+        {
+          "title": "Alphabet Inc. (GOOG) - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/GOOG"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "271.98",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-3.74%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "38.67",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "283.76",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "306.24",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "334.74",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "262.53",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "407.79",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "neutral",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "MDB",
+      "title": "MongoDB, Inc.",
+      "subtitle": "Close $260.00 (-3.93%) | Signal: neutral",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "summary": "MDB's results show healthy Atlas growth and a raised outlook, but the stock fell and is negative over two years.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "MDB closed at $260.00, down 3.93%, with a neutral signal. Yahoo Finance shows a 52-week range of $215.68-$473.10, and the two-year total return is -12.52%.",
+            "A Yahoo Finance snippet says MongoDB reported 24% quarterly revenue growth and sustained 29% Atlas growth while raising its fiscal-year outlook. WSJ headlines include 'MongoDB Delivers a Beat and Raise\u2014and the Stock Gets Punished Anyway'.",
+            "Another Yahoo Finance headline asks whether Atlas growth momentum can continue. A Zacks-style snippet notes MDB trades at a premium forward P/E to its industry, but it is dated 2025 and its figures are not used here."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "Sustained Atlas (managed database) growth and a raised outlook suggest continued demand for cloud databases as AI applications need operational data stores. The negative market reaction to a beat and raise points to high valuation expectations. For Snowflake/Databricks-style platforms, MongoDB's growth shows operational databases competing for the same AI-application data budgets.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for MDB. The other SEC-filing pages in the results were for unrelated companies.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for MDB",
+          "url": "https://finance.yahoo.com/quote/MDB/"
+        },
+        {
+          "title": "MongoDB, Inc. (MDB) - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/MDB/research-reports"
+        },
+        {
+          "title": "MongoDB latest stock news - Yahoo Finance",
+          "url": "https://sg.finance.yahoo.com/quote/MDB/news"
+        },
+        {
+          "title": "MDB MongoDB, Inc.",
+          "url": "https://finance.yahoo.com/quote/MDB"
+        },
+        {
+          "title": "MongoDB Inc. - WSJ",
+          "url": "https://www.wsj.com/market-data/stock/mdb"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "260.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-3.93%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "35.87",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "297.26",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "333.36",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "329.27",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "215.68",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "473.10",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "neutral",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "key": "MSFT",
+      "title": "Microsoft Corporation",
+      "subtitle": "Close $441.60 (-3.56%) | Signal: bearish | Pattern: breakdown",
+      "badge": "Bearish",
+      "tone": "negative",
+      "summary": "MSFT has a bearish breakdown signal after a 3.56% decline, even though recent analyst target raises were positive.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "MSFT closed at $441.60, down 3.56% on Dec 10, with a bearish signal and a breakdown pattern. The pre-market price was $452.42.",
+            "Yahoo Finance lists Oct 29, 2026 target raises: Citizens to $625 from $550, Truist to $630 from $600, StoneX to $630 from $600 and Guggenheim to $595 from $586. Another Yahoo snippet says Argus rates its top 10 MSFT analyst items as BUY.",
+            "A WSJ headline reads 'Microsoft Stock Was Dodging the AI Selloff', and the two-year total return is -0.10%."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "The October target raises suggest analysts still see strong Azure and AI demand, which supports GPU capacity and cloud AI spending. The breakdown signal and the AI-selloff headline show the market is questioning how durable that demand is. For Snowflake/Databricks-style platforms, Microsoft is both a partner and a competitor through its own data and AI services.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for MSFT. The other SEC-filing pages in the results were for unrelated companies.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for MSFT",
+          "url": "https://finance.yahoo.com/quote/MSFT/"
+        },
+        {
+          "title": "Microsoft analyst ratings - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/MSFT/analysis"
+        },
+        {
+          "title": "Microsoft Corporation (MSFT)",
+          "url": "https://finance.yahoo.com/quote/MSFT"
+        },
+        {
+          "title": "Microsoft Corp. - WSJ",
+          "url": "https://www.wsj.com/market-data/stock/msft"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "441.60",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-3.56%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "32.29",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "486.00",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "511.78",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "446.92",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "347.87",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "558.07",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "bearish",
+          "tone": "negative"
+        }
+      ]
+    },
+    {
+      "key": "SNOW",
+      "title": "Snowflake Inc.",
+      "subtitle": "Close $279.39 (-4.40%) | Signal: neutral",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "summary": "SNOW fell 4.4% despite AI-driven revenue headlines and mostly Buy ratings, and one target was recently lowered.",
+      "sections": [
+        {
+          "heading": "Latest news",
+          "bullets": [
+            "SNOW closed at $279.39, down 4.40% on Dec 10, with a neutral signal. The 50-day average is $307.31, the all-time high is $429.00 and short interest is 4.73% of float.",
+            "WSJ headlines include 'Snowflake Raises Full-Year View as AI Demand Boosts Revenue', 'Snowflake Earnings Mixed As AI Drives Revenue Beat, Impacts Margins' and 'Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet'.",
+            "Yahoo Finance lists Buy ratings from Citigroup ($500) and DA Davidson ($450) on Dec 3, and Rosenblatt ($390) on Dec 4. It also lists Macquarie at Neutral ($350, Dec 4) and B of A Securities cutting its target to $400 from $470 on Nov 20."
+          ],
+          "tone": null
+        },
+        {
+          "heading": "What it means for data and AI infrastructure",
+          "body": "AI demand lifting Snowflake's revenue and its full-year outlook suggests that data warehouse demand is still growing as enterprises prepare data for AI workloads. The margin impact from AI and the lowered target at B of A show that investors are watching profitability. Competition with Databricks-style platforms and hyperscalers is a likely factor, but the supplied data does not give specifics.",
+          "tone": null
+        },
+        {
+          "heading": "Recent SEC filings",
+          "body": "No results with sec.gov URLs were returned for SNOW. The other SEC-filing pages in the results were for unrelated companies.",
+          "tone": null
+        }
+      ],
+      "sources": [
+        {
+          "title": "Financial Analysis for SNOW",
+          "url": "https://finance.yahoo.com/quote/SNOW/"
+        },
+        {
+          "title": "Snowflake analyst ratings - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/SNOW/analysis"
+        },
+        {
+          "title": "Snowflake analyst insights - Yahoo Finance UK",
+          "url": "https://uk.finance.yahoo.com/quote/SNOW/analyst-insights"
+        },
+        {
+          "title": "Snowflake Inc. (SNOW) - Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/SNOW"
+        },
+        {
+          "title": "Snowflake Inc. - WSJ",
+          "url": "https://www.wsj.com/market-data/stock/snow"
+        }
+      ],
+      "data_metrics": [
+        {
+          "label": "Close",
+          "value": "279.39",
+          "tone": "neutral"
+        },
+        {
+          "label": "Day change",
+          "value": "-4.40%",
+          "tone": "negative"
+        },
+        {
+          "label": "RSI 14",
+          "value": "45.47",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 20",
+          "value": "282.57",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 50",
+          "value": "306.11",
+          "tone": "neutral"
+        },
+        {
+          "label": "SMA 200",
+          "value": "252.83",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w low",
+          "value": "118.30",
+          "tone": "neutral"
+        },
+        {
+          "label": "52w high",
+          "value": "384.56",
+          "tone": "neutral"
+        },
+        {
+          "label": "Signal",
+          "value": "neutral",
+          "tone": "neutral"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Theme across the six companies",
+      "body": "Every name fell on the session, and five of the six carry a neutral signal. MSFT is the exception: its signal is bearish with a breakdown pattern. The news snippets show AI demand lifting revenue at data platforms (Snowflake, MongoDB), while margin pressure, guidance changes and AI-spending fears weigh on sentiment (Datadog, Snowflake)."
+    },
+    {
+      "heading": "Data limitations",
+      "body": "Several results were generic quote pages, filing indexes or unrelated tickers, and many headlines are undated snippets. No result URL was on sec.gov, so no SEC filings are cited for any company."
+    }
+  ],
+  "tables": [],
+  "footer": "Analysis based solely on supplied research rows (updated 2026-12-11). This is not investment advice and is not a recommendation to buy or sell any security.",
+  "generated_at": "Dec 10, 2026 11:08 PM EST"
+}
