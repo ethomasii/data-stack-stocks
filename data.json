@@ -1,42 +1,42 @@
 {
-  "title": "Data & AI Infrastructure Watch: AMZN, DDOG, GOOGL, MDB, MSFT, SNOW",
-  "subtitle": "News-driven analysis from supplied research rows (data as of 2026-12-11)",
-  "summary": "AI demand is still lifting cloud, database and observability vendors. AWS grew 39%, Snowflake product revenue grew 45%, and Google Cloud's backlog reached $561B. The market is penalizing spending intensity, customer concentration and slowing customer adds: all six stocks closed lower on the day, and Microsoft carries a bearish breakdown signal. Capacity and capex (Amazon, Alphabet, Microsoft) set the pace for GPU and cloud AI supply, while data-platform and observability names are judged on usage durability and AI-workload margins.",
+  "title": "Data and AI Infrastructure Watch: AMZN, DDOG, GOOGL, MDB, MSFT, SNOW",
+  "subtitle": "News-driven analysis from supplied research rows (data as of 2026-12-14)",
+  "summary": "Hyperscaler cloud demand is strong, with AWS growing 39%, Azure 48% and Google Cloud more than doubling, and backlogs of $578B, $677B and $561B respectively. Investors are weighing that demand against record AI capex and pressured free cash flow, which has hit software names on guidance and customer-acquisition details (Datadog's largest AI customer, MongoDB's slower net-new customers, Snowflake's AI-related margin pressure). For data platforms, the common thread is that AI is pulling more consumption onto warehouses, databases and observability tools, while hyperscaler partnerships and in-house silicon raise the competitive stakes. This is analysis, not investment advice.",
   "headline_metrics": [
     {
       "label": "AMZN close",
-      "value": "$249.89",
-      "delta": "-2.97%",
+      "value": "252.39",
+      "delta": "+1.00%",
       "tone": "neutral"
     },
     {
       "label": "DDOG close",
-      "value": "$174.41",
-      "delta": "-5.64%",
+      "value": "165.35",
+      "delta": "-5.19%",
       "tone": "neutral"
     },
     {
       "label": "GOOGL close",
-      "value": "$271.98",
-      "delta": "-3.74%",
+      "value": "268.85",
+      "delta": "-1.15%",
       "tone": "neutral"
     },
     {
       "label": "MDB close",
-      "value": "$260.00",
-      "delta": "-3.93%",
+      "value": "252.28",
+      "delta": "-2.97%",
       "tone": "neutral"
     },
     {
       "label": "MSFT close",
-      "value": "$441.60",
-      "delta": "-3.56%",
+      "value": "439.91",
+      "delta": "-0.38%",
       "tone": "neutral"
     },
     {
       "label": "SNOW close",
-      "value": "$279.39",
-      "delta": "-4.40%",
+      "value": "265.00",
+      "delta": "-5.15%",
       "tone": "neutral"
     }
   ],
@@ -44,82 +44,86 @@
     {
       "key": "AMZN",
       "title": "Amazon.com, Inc.",
-      "badge": "Bullish",
-      "tone": "positive",
-      "subtitle": "Close $249.89 (-2.97%) | Signal: neutral",
-      "summary": "AWS is accelerating on AI demand with a large backlog, but record capex and a soft Q4 sales midpoint keep the shares under pressure.",
+      "badge": "Neutral",
+      "tone": "neutral",
+      "subtitle": "Close 252.39 (+1.00%) | signal: neutral | patterns: none",
+      "summary": "AWS growth of 39% and a $578B backlog support the AI cloud thesis, but $220B of 2026 capex and negative trailing free cash flow keep the tone balanced.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "AWS revenue growth accelerated to 39.3% in Q3 (from 37% in Q2) with a $578B backlog; management says demand exceeds supply and capacity additions are the main limit on growth. Q4 guidance of $240.0B-$247.0B net sales had a midpoint below analyst estimates, while the $28.5B-$33.5B operating income range implies strong profitability.",
-            "At re:Invent (Nov. 30-Dec. 4), AWS said its next AI chip is ahead of early performance goals and released its own model, Ergo, running on Trainium3. Amazon's chip lineup passed $25B in annualized revenue in Q2, and it intends to sell Trainium outside AWS late in 2027.",
-            "Analysts raised targets after the quarter (e.g., Goldman to $375, JPMorgan and Barclays to $365) as 2026 capex was lifted to $220B from $200B. Stifel initiated at Buy ($325) and TD Cowen raised to $360 on Dec. 7-8, though coverage notes spending is outrunning cash flow."
+            "Q3 2026 AWS revenue rose 39% to $46B and backlog reached $578B, though Amazon missed overall revenue and earnings expectations and its Q4 outlook (net sales $240.0B-$247.0B, operating income $28.5B-$33.5B) had a sales midpoint below analyst estimates.",
+            "2026 capex is expected at about $220B with 'meaningfully more' in 2027; trailing 12-month free cash flow fell to negative $42.4B from positive $14.8B.",
+            "At AWS re:Invent, Amazon unveiled its first open-source AI model (Ergo) and inference-focused AI chips, and OpenAI and Anthropic models became available through AWS AI Factories; TD Cowen named Amazon a top 2027 internet pick and raised its target to $360 from $340."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Amazon's supply-constrained AWS and rising capex point to continued demand for cloud AI capacity and accelerators, with in-house Trainium aimed at lowering AI cost and easing reliance on third-party GPU supply. On-premises AI Factories and Bedrock adoption widen the channel for AI-ready data workloads. For Snowflake/Databricks-style platforms, a faster-growing AWS strengthens a host and a competitor at once, which raises the bar on differentiation above the infrastructure layer.",
+          "body": "Management says demand exceeds supply, so GPU and custom-silicon (Trainium) capacity additions are the main limit on AWS growth, which supports demand for AI compute, databases and warehouses running on AWS. On-premises AI Factories and chips offered beyond AWS signal that hyperscalers want to own more of the AI stack. Independent data platforms such as Snowflake and Databricks will increasingly compete and partner with a cloud provider that is also expanding its own AI and data services.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for AMZN.",
+          "body": "No sec.gov results were supplied for AMZN, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "Amazon Stock Forecast - TradingNEWS",
+          "title": "Amazon Stock Forecast \u2014 AMZN $269 Upside Target on 39% AWS Growth",
           "url": "https://www.tradingnews.com/news/amazon-stock-slides-to-248-31-as-anthropic-stake-shrinks-to-169-6b-269-usd-upside-target-on-aws-strength"
         },
         {
-          "title": "Is Amazon Stock a Buy After AWS re:Invent? - Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent"
+          "title": "Is Amazon Stock Outperforming the S&P 500?",
+          "url": "https://www.barchart.com/story/news/9019932/is-amazon-stock-outperforming-the-sp-500"
         },
         {
-          "title": "AMZN price target hikes - Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amzn-stock-price-target-hikes-amazon-ai-hyperscaler-pedestal/cZN4e5BRJP7"
+          "title": "Amazon Stock Is Down 9% From Its High",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-down-9-high-190104279.html"
         },
         {
-          "title": "Amazon AI business - Globe and Mail",
+          "title": "Amazon's AI Business Could Earn More Than Wall Street Expects",
           "url": "https://www.theglobeandmail.com/investing/markets/stocks/AMZN/pressreleases/9186125/amazons-amzn-ai-business-could-earn-more-than-wall-street-expects"
         },
         {
-          "title": "AMZN - Yahoo Finance",
-          "url": "https://finance.yahoo.com/quote/AMZN"
+          "title": "Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model",
+          "url": "https://www.investors.com/news/technology/amazon-stock-amzn-ai-aws-reinvent-analyst-views"
+        },
+        {
+          "title": "Amazon's stock could surge more than 40% as heavy AI spending pays off, analyst says",
+          "url": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?eafs_enabled=false"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "249.89",
+          "value": "252.39",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-2.97%",
-          "tone": "negative"
+          "value": "+1.00%",
+          "tone": "positive"
         },
         {
           "label": "RSI 14",
-          "value": "44.55",
+          "value": "46.68",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "257.35",
+          "value": "256.60",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "256.41",
+          "value": "256.49",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "248.41",
+          "value": "248.63",
           "tone": "neutral"
         },
         {
@@ -144,80 +148,84 @@
       "title": "Datadog, Inc.",
       "badge": "Neutral",
       "tone": "neutral",
-      "subtitle": "Close $174.41 (-5.64%) | Signal: neutral",
-      "summary": "Observability demand remains strong, but flat Q4 guidance tied to one large AI customer's reduced usage has reset the stock.",
+      "subtitle": "Close 165.35 (-5.19%) | signal: neutral | patterns: volume_spike",
+      "summary": "Strong 35% growth and expanding AI observability demand are overshadowed by a flat Q4 guide tied to its largest AI customer's minimum commitment.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "Q3 2026 revenue rose about 35% to $1.20B and non-GAAP EPS of $0.81 beat estimates, but Q4 revenue guidance of $1.19B-$1.20B is roughly flat sequentially. Management built in a large AI customer reducing usage to its contract minimum; shares have fallen about 36% since September per TIKR.",
-            "At Barclays' conference on Dec. 9, Datadog said non-AI customer growth accelerated to the upper 20s (from the low 20s), infrastructure monitoring passed $2B in ARR, and it serves 850+ AI companies including all of the top 15.",
-            "Shares jumped about 8% on Dec. 8 after peer SailPoint's results. Consensus remains Strong Buy across 46 analysts, but StoneX cut its target to $240 from $330 (Buy) on near-term AI-cohort revenue predictability."
+            "Q3 revenue of $1.197B grew 35.2% and beat estimates, but Q4 guidance of $1.19B-$1.20B (about 25%-26% growth) is flat sequentially because the largest AI customer is counted only at its minimum commitment; the stock fell on Nov. 4 (sources cite roughly 12%-14%) and several analysts cut targets, e.g. RBC to $270 from $320.",
+            "At Barclays' conference on Dec. 9, Datadog said non-AI customer growth accelerated to the upper 20s, infrastructure monitoring passed $2B in ARR, and it works with more than 850 AI companies.",
+            "Datadog launched autonomous Bits AI capabilities and an AI Control Plane; the current volume spike coincides with a 5.19% decline in the latest close."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Datadog's results show AI and cloud complexity expanding the monitoring footprint, supporting observability demand, while AI-native customer usage can swing quarter to quarter. The company's MinIO on-premises lakehouse partnership signals it is moving closer to data-heavy workloads. For data platforms such as Snowflake and Databricks, observability vendors are adjacent budget competitors for AI-workload spend, and concentration in a few large AI buyers is a shared risk.",
+          "body": "AI and cloud complexity are adding systems to monitor, which supports observability demand, but concentration in a few large AI customers and lower-priced AI renewals make usage lumpy. The episode shows that AI-native consumption can swing quickly, a risk that also applies to consumption-priced warehouses and databases. Platform breadth (monitoring, security, AI agents) is becoming the competitive lever versus point tools and hyperscaler-native monitoring.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for DDOG.",
+          "body": "No sec.gov results were supplied for DDOG, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "Datadog at Barclays conference - Investing.com",
+          "title": "Datadog Drops 43.5% in a Month: Guidance Concerns Take Center Stage",
+          "url": "https://tickeron.com/blogs/datadog-ddog-drops-43-5-in-a-month-guidance-concerns-take-center-stage-48134"
+        },
+        {
+          "title": "Datadog at Barclays conference: AI and cloud complexity fuel growth",
           "url": "https://www.investing.com/news/transcripts/datadog-at-barclays-conference-ai-and-cloud-complexity-fuel-growth-93CH-5077071"
         },
         {
-          "title": "Datadog Has Lost 36% Since September - TIKR",
-          "url": "https://www.tikr.com/blog/datadog-has-lost-36-since-september-its-q4-guide-points-to-25-growth"
+          "title": "Datadog Fell 12% on a Flat Fourth-Quarter Outlook",
+          "url": "https://www.tikr.com/blog/datadog-fell-12-on-a-flat-fourth-quarter-outlook-analysts-raised-its-2027-earnings-estimate-6"
         },
         {
-          "title": "Why Datadog Stock Rallied on Tuesday - Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/08/why-datadog-stock-rallied-on-tuesday"
+          "title": "How Investors Are Reacting To Datadog Lower Customer Spending",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-datadog-ddog-lower-101945565.html"
         },
         {
-          "title": "Are Wall Street Analysts Predicting Datadog Stock Will Climb or Sink? - Barchart",
-          "url": "https://www.barchart.com/story/news/8852709/are-wall-street-analysts-predicting-datadog-stock-will-climb-or-sink"
+          "title": "Datadog News \u2014 TradingView",
+          "url": "https://www.tradingview.com/symbols/LS-A2PSFR/news?section=latest"
         },
         {
-          "title": "Conservative Guidance At Datadog - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/conservative-guidance-datadog-ddog-changed-051624653.html"
+          "title": "Did The Market Read Datadog Stock Right?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/did-market-read-datadog-stock-195649587.html"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "174.41",
+          "value": "165.35",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-5.64%",
+          "value": "-5.19%",
           "tone": "negative"
         },
         {
           "label": "RSI 14",
-          "value": "42.72",
+          "value": "39.17",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "174.98",
+          "value": "174.02",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "219.58",
+          "value": "217.35",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "206.36",
+          "value": "206.60",
           "tone": "neutral"
         },
         {
@@ -242,85 +250,89 @@
       "title": "Alphabet Inc.",
       "badge": "Neutral",
       "tone": "neutral",
-      "subtitle": "Close $271.98 (-3.74%) | Signal: neutral",
-      "summary": "Cloud backlog and Search growth are strong, but heavy capex and negative free cash flow dominate sentiment.",
+      "subtitle": "Close 268.85 (-1.15%) | signal: neutral | patterns: none",
+      "summary": "Google Cloud's doubling revenue and $561B backlog contrast with rising capex, suspended buybacks and trimmed analyst targets.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "Q3 revenue rose 25% to $127.6B; Google Cloud revenue reached $30.7B with a $561B backlog, and Search query growth was the fastest in five years.",
-            "Capex guidance for 2026 is $195B-$205B, and executives said 2027 spending will increase significantly (one source cites above $300B). Q3 free cash flow was negative $9.1B, buybacks were reported suspended, and long-term debt reportedly reached $125.1B.",
-            "JPMorgan reiterated Overweight with a $375 target as frontier models and a consumer AI agent came into focus; Google also launched a Gemini agent across Workspace and a first on-premises quantum deal with MIT. UBS assumed coverage at Neutral ($320), and several banks cut targets after the Q3 Search and FCF miss."
+            "Q3 revenue rose 25% to $127.6B; Google Cloud revenue more than doubled to $30.7B (103% growth) with a $561B backlog, and Search revenue grew 12%.",
+            "2026 capex guidance is $195B-$205B and management expects spending to 'increase significantly' in 2027; one source says buybacks were suspended and long-term debt more than doubled to $125.1B.",
+            "Piper Sandler lowered its target to $342 from $345 (Overweight) and Stifel initiated at Hold on Dec. 8; the stock fell about 12.6% after Q3 earnings, per TipRanks data."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Alphabet's capex trajectory and Cloud backlog indicate sustained demand for GPU/TPU capacity and cloud AI services, with in-house TPUs a differentiator in a constrained supply market. Reliance on third-party compute during the Cloud ramp and community pushback on data centers are execution risks. For Snowflake/Databricks-style platforms, Google Cloud is both a hosting partner and a competitor bundling data and AI services, which pressures differentiation.",
+          "body": "Broad GCP demand across TPUs, GPUs, Gemini adoption, cybersecurity and data analytics points to continued demand for cloud AI and warehouse workloads, with sales of in-house TPUs adding a non-GPU capacity path. Capex heavy enough to pressure free cash flow through 2027 means Google is competing on capacity and price. That intensifies pressure on independent platforms such as Snowflake and Databricks, which both rely on and compete with hyperscaler data services.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for GOOGL.",
+          "body": "No sec.gov results were supplied for GOOGL, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "Google Stock Price Forecast - TradingNEWS",
+          "title": "Google Stock Price Forecast \u2014 GOOGL $320 Upside Target on Cloud Backlog",
           "url": "https://www.tradingnews.com/news/lphabet-stock-falls-to-285-36-on-ai-spending-fears-holding-272-keeps-320-usd-upside-target-alive"
         },
         {
-          "title": "Why Is Alphabet (GOOGL) Stock Up Today? - Tickeron",
-          "url": "https://tickeron.com/blogs/why-is-alphabet-inc-googl-stock-up-2-11-today-42478"
-        },
-        {
-          "title": "Alphabet fair value trim - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-gets-fair-001209637.html"
-        },
-        {
-          "title": "GOOGL - Robinhood",
+          "title": "Alphabet Class A: GOOGL News | Robinhood",
           "url": "https://robinhood.com/us/en/stocks/GOOGL"
         },
         {
-          "title": "GOOGL - TipRanks",
-          "url": "https://www.tipranks.com/stocks/googl"
+          "title": "Alphabet Stock Is Falling. Here's Why Investors Should Be Buying the Dip.",
+          "url": "https://www.barchart.com/story/news/8903407/alphabet-stock-is-falling-heres-why-investors-should-be-buying-the-dip"
+        },
+        {
+          "title": "Is Google Services Still the Prime Earnings Engine for Alphabet Stock?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/google-services-still-prime-earnings-130600190.html"
+        },
+        {
+          "title": "Alphabet Inc. (GOOGL) \u2014 Yahoo Finance",
+          "url": "https://uk.finance.yahoo.com/quote/GOOGL"
+        },
+        {
+          "title": "Alphabet Class A (GOOGL) Earnings Dates \u2014 TipRanks",
+          "url": "https://www.tipranks.com/stocks/googl/earnings"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "271.98",
+          "value": "268.85",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-3.74%",
+          "value": "-1.15%",
           "tone": "negative"
         },
         {
           "label": "RSI 14",
-          "value": "38.67",
+          "value": "37.18",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "283.76",
+          "value": "282.28",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "306.24",
+          "value": "304.86",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "334.74",
+          "value": "334.56",
           "tone": "neutral"
         },
         {
           "label": "52w low",
-          "value": "262.53",
+          "value": "262.07",
           "tone": "neutral"
         },
         {
@@ -338,78 +350,86 @@
     {
       "key": "MDB",
       "title": "MongoDB, Inc.",
-      "badge": "Neutral",
-      "tone": "neutral",
-      "subtitle": "Close $260.00 (-3.93%) | Signal: neutral",
-      "summary": "A beat-and-raise quarter with Atlas growing 29% was overshadowed by slower customer additions, a Q4 growth step-down and a CEO transition.",
+      "badge": "Bearish",
+      "tone": "negative",
+      "subtitle": "Close 252.28 (-2.97%) | signal: bearish | patterns: breakdown",
+      "summary": "Beat-and-raise results and steady Atlas growth are offset by slowing net-new customer additions, leadership transition and a bearish breakdown signal.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "Q3 FY2027 revenue was $781.7M (+24%) and adjusted EPS $1.68, above estimates. Atlas grew 29% for the sixth straight quarter, and full-year revenue guidance was raised to $3.055B-$3.06B.",
-            "Shares fell about 17% on Dec. 2 after net new customers were only about 1,300 (less than half the prior quarter, mostly in lowest-paid self-serve tiers) and Q4 revenue guidance of $814M-$819M implies roughly 17-18% growth.",
-            "Analysts were mixed: Citi cut its target to $490 from $525, Morgan Stanley to $420 from $430 (Overweight), and BofA kept Buy at $450. A pending CEO transition and the Firebolt real-time analytics acquisition (expected to contribute in FY2028) remain in focus."
+            "Fiscal Q3 2027 revenue of $781.7M grew 24.4% and beat estimates; Atlas grew 29% for a sixth straight quarter, Q4 revenue is guided to $814M-$819M and FY27 revenue to $3.055B-$3.06B.",
+            "Net new customers fell to about 1,300 from about 2,900 as self-service additions slowed; Citi cut its target to $490 from $525 (Buy) and Morgan Stanley to $420 from $430 (Overweight), and shares fell sharply after the report.",
+            "MongoDB launched Atlas Infinite and Atlas Agent Engine for AI agents (expected generally available in fiscal 2028); one source puts the close about 46% below the August peak of $473.10."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Atlas growth near 29% shows continued demand for operational databases supporting AI applications, and the Firebolt deal extends MongoDB toward real-time analytics on live data. Slowing self-serve sign-ups, and the possibility that AI coding agents influence database choice, are competitive concerns. For Snowflake/Databricks-style platforms, MongoDB's push into analytics narrows the boundary between operational and analytical systems.",
+          "body": "Enterprise demand for operational databases supporting AI workloads and application modernization remains healthy, with AI-native customers at roughly 3%-5% of Atlas. The risk is competition from PostgreSQL and hyperscaler databases and a shift to AI-driven discovery that hurts small-customer acquisition. Versus Snowflake and Databricks-style platforms, MongoDB is positioning as the operational and agent-memory layer, which is a differentiated but contested niche.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for MDB. Investing.com references Form 144 filings (Dec. 3 and Dec. 6), but those links are not on sec.gov.",
+          "body": "No sec.gov results were supplied for MDB, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "MongoDB Stock Price Today - Investing.com",
-          "url": "https://www.investing.com/equities/mongodb"
+          "title": "MongoDB (MDB): Inside the $410 Price Target",
+          "url": "https://tickeron.com/blogs/mongodb-mdb-inside-the-410-price-target-and-the-62-upside-analysts-are-pricing-in-62920"
         },
         {
-          "title": "MongoDB's steady Atlas growth - TradingView",
+          "title": "MongoDB's 'Unexpected Softness' In New Customers \u2014 Citi",
+          "url": "https://www.tradingview.com/news/stocktwits:b148e0306094b:0-mongodb-s-unexpected-softness-in-new-customers-signals-wider-software-pressure-citi-says"
+        },
+        {
+          "title": "MongoDB's steady Atlas growth draws analysts' praise",
           "url": "https://www.tradingview.com/news/seekingalpha:a9691c57c094b:0-mongodb-s-steady-atlas-growth-draws-analysts-praise-but-customer-additions-raise-concerns"
         },
         {
-          "title": "Why MongoDB Stock Is Down Again - Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-mongodb-stock-down-again-175002914.html"
+          "title": "MongoDB Q3 CY2026 deep dive \u2014 StockStory",
+          "url": "https://stockstory.org/us/stocks/nasdaq/mdb/news/earnings-call/mongodb-q3-cy2026-deep-dive-guidance-lifts-but-market-focuses-on-customer-acquisition-slowdown"
         },
         {
-          "title": "MongoDB Stocks Jump as UBS Upgrade Bets on AI Workloads - TradingView",
-          "url": "https://www.tradingview.com/news/gurufocus:8a3391f08094b:0-mongodb-stocks-jump-6-68-as-ubs-upgrade-bets-on-ai-workloads"
+          "title": "MongoDB Sees Enterprise Demand Fueling Atlas Growth",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mongodb-sees-enterprise-demand-fueling-091204562.html"
+        },
+        {
+          "title": "Will Raised Guidance Change MongoDB Stock Narrative",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-change-mongodb-mdb-151513695.html"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "260.00",
+          "value": "252.28",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-3.93%",
+          "value": "-2.97%",
           "tone": "negative"
         },
         {
           "label": "RSI 14",
-          "value": "35.87",
+          "value": "34.15",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "297.26",
+          "value": "292.89",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "333.36",
+          "value": "331.37",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "329.27",
+          "value": "328.85",
           "tone": "neutral"
         },
         {
@@ -424,8 +444,8 @@
         },
         {
           "label": "Signal",
-          "value": "neutral",
-          "tone": "neutral"
+          "value": "bearish",
+          "tone": "negative"
         }
       ]
     },
@@ -434,80 +454,84 @@
       "title": "Microsoft Corporation",
       "badge": "Bearish",
       "tone": "negative",
-      "subtitle": "Close $441.60 (-3.56%) | Signal: bearish | Pattern: breakdown",
-      "summary": "Strong Azure fundamentals are overshadowed by OpenAI-slowdown worries, regulatory scrutiny headlines and a bearish technical breakdown.",
+      "subtitle": "Close 439.91 (-0.38%) | signal: bearish | patterns: breakdown",
+      "summary": "Azure growth of 48% and a $677B commercial backlog are being weighed against EU gatekeeper designation, OpenAI-growth worries and doubled capex.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "Stifel's Brad Reback said slowing OpenAI growth is weighing on the stock (down 19% over a month) and could trim about $500M, up to two points, from Azure's December-quarter growth. He does not expect a miss versus the 49%-50% Azure target but sees less upside.",
-            "A Culpium report cited by Benzinga said U.S. officials are examining Microsoft's and AWS's role in giving Chinese entities access to advanced AI technology. MSFT is trading below its 20- and 50-day averages with weak MACD momentum.",
-            "Fundamentals remain solid: fiscal Q1 revenue was $92.28B versus $90.74B expected, Azure grew about 48%, and enterprise AI deals (Danaher, V2X, Audi, Intel) deepen embedded usage. Consensus is Strong Buy with a mean target near $630."
+            "Fiscal Q1 2027 revenue rose 19% to $92.3B with adjusted EPS of $4.89 vs $4.72 expected; Azure grew 48%, Microsoft Cloud revenue reached $63.9B (+30%) and commercial RPO hit $677B (+73%).",
+            "The European Commission designated Azure a 'gatekeeper' under the Digital Markets Act, giving Microsoft six months to ease customer switching; penalties can reach 10% of global annual revenue.",
+            "Stifel's Brad Reback says slower OpenAI growth is weighing on the shares and could trim about two points from Azure's December-quarter growth; quarterly capex more than doubled to about $39B."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Azure growth near 48-50% and rising capex confirm strong demand for cloud AI and GPU capacity, but the OpenAI dependency shows how concentrated AI workload demand can be. OpenAI now being allowed to serve customers via other clouds also loosens exclusivity. For Snowflake/Databricks-style platforms, Microsoft's Fabric and Foundry compete directly, while Snowflake's expanded multibillion-dollar Azure commitment shows the partner-competitor dynamic.",
+          "body": "Recurring AI service spend on Azure and a very large contracted backlog indicate durable demand for cloud AI and GPU capacity, while OpenAI's ability to use other clouds loosens Azure's exclusivity. EU switching rules could make cloud and data workloads more portable, which may benefit neutral data platforms such as Snowflake, which just expanded its Microsoft partnership. Heavy capex and free cash flow pressure show the cost of staying competitive in AI infrastructure.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for MSFT.",
+          "body": "No sec.gov results were supplied for MSFT, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "Microsoft stock is getting crushed - Yahoo Finance",
+          "title": "Microsoft (MSFT) Has Pulled Back from Its High \u2014 The Globe and Mail",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/META/pressreleases/9255345/microsoft-msft-has-pulled-back-from-its-high-and-i-think-its-a-buying-opportunity"
+        },
+        {
+          "title": "Why Is Microsoft Down 7.6% Since Last Earnings Report?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-down-7-153027471.html"
+        },
+        {
+          "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
           "url": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html"
         },
         {
-          "title": "Microsoft Stock Falls Wednesday - Benzinga",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63998746/microsoft-stock-falls-wednesday-whats-going-on"
+          "title": "Why is Microsoft stock sliding today? \u2014 Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-sliding-today-93CH-5076846"
         },
         {
-          "title": "MSFT Stock Has the Most at Stake - Barchart",
-          "url": "https://www.barchart.com/story/news/9234523/msft-stock-has-the-most-at-stake-as-openais-sales-stall-sam-altman-warned-someone-is-going-to-lose-a-phenomenal-amount-of-money-on-ai"
+          "title": "Microsoft Stock Could Be Poised for a Strong Comeback in 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-could-poised-strong-141728801.html"
         },
         {
-          "title": "Alphabet vs. Microsoft - Tickeron",
-          "url": "https://tickeron.com/blogs/alphabet-googl-vs-microsoft-msft-where-i-come-out-in-this-ai-spending-debate-59074"
-        },
-        {
-          "title": "Microsoft enterprise AI partnerships - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-enterprise-ai-partnerships-001743463.html"
+          "title": "Microsoft (MSFT) Stock Price, News & Analysis \u2014 MarketBeat",
+          "url": "https://www.marketbeat.com/stocks/NASDAQ/MSFT"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "441.60",
+          "value": "439.91",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-3.56%",
+          "value": "-0.38%",
           "tone": "negative"
         },
         {
           "label": "RSI 14",
-          "value": "32.29",
+          "value": "31.88",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "486.00",
+          "value": "481.89",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "511.78",
+          "value": "510.34",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "446.92",
+          "value": "447.12",
           "tone": "neutral"
         },
         {
@@ -532,84 +556,84 @@
       "title": "Snowflake Inc.",
       "badge": "Neutral",
       "tone": "neutral",
-      "subtitle": "Close $279.39 (-4.40%) | Signal: neutral",
-      "summary": "Product revenue growth accelerated to 45% and guidance rose, but AI-workload margin dilution and a high valuation temper the reaction.",
+      "subtitle": "Close 265.00 (-5.15%) | signal: neutral | patterns: volume_spike",
+      "summary": "Accelerating 43% revenue growth and expanded Microsoft and Oracle partnerships are tempered by AI-driven gross-margin pressure and a 5.15% drop on a volume spike.",
       "sections": [
         {
           "heading": "Latest news",
           "bullets": [
-            "Q3 FY2027 revenue was $1.74B (+43%) versus a $1.65B estimate; product revenue grew 45%, the fourth straight quarter of acceleration. Non-GAAP EPS of $0.57 missed the $0.60 consensus.",
-            "FY2027 product revenue guidance was raised to $6.232B from $6.070B, with Q4 product revenue guided to $1.719B-$1.724B (+40-41%). Full-year non-GAAP product gross margin is expected at 73.5% as lower-margin AI workloads grow; Phillip Securities trimmed its target to $417 from $423 on margin risk.",
-            "Snowflake expanded its Microsoft partnership with a multibillion-dollar Azure commitment and named Brad Floering CFO. Morningstar raised fair value to $300 (fairly valued), while TD Cowen maintained Buy at $450."
+            "Q3 FY27 revenue rose 43% to $1.74B vs a $1.65B estimate; adjusted EPS of $0.57 missed the $0.60 forecast, FY27 product revenue guidance was raised to $6.232B (39% growth) and Q4 product revenue is expected to grow about 40.5%.",
+            "Snowflake expanded its Microsoft collaboration (a multi-billion-dollar Azure commitment over about five years), Oracle will offer Snowflake as a first-party service on OCI, and Brad Floering was named CFO.",
+            "Phillip Securities kept Buy but trimmed its target to $417 from $423 on AI-related gross-margin risk; FY27 non-GAAP product gross margin guidance is 73.5%. Benzinga noted a software-sector rebound on Tuesday, while the latest close is down 5.15%."
           ],
           "tone": null
         },
         {
           "heading": "What it means for data and AI infrastructure",
-          "body": "Accelerating consumption shows AI is pulling more data into cloud warehouses, supporting demand for warehouse and cloud AI capacity, with Snowflake guiding to Oracle and Nebius capacity in its outlook, an example of GPU and cloud supply constraints. Margin dilution from AI workloads is the trade-off. Competitively, Databricks was reported at a $7B+ revenue run-rate growing 80%+, and hyperscalers sell overlapping services, so Snowflake's growth rests on AI adoption and platform breadth.",
+          "body": "Record net new ARR, adoption of CoCo and CoWork, and AI-assisted migrations show AI pulling more workloads and data onto warehouses, supporting consumption demand. Multi-cloud tie-ups with Microsoft, Oracle and AWS Marketplace help Snowflake coexist with hyperscalers, but AI usage lowers margins. Databricks, reported at a run-rate above $7B growing more than 80%, remains the key private rival, so margin and growth quality will define the competitive picture.",
           "tone": null
         },
         {
           "heading": "Recent SEC filings",
-          "body": "No sec.gov filings appeared in the supplied results for SNOW.",
+          "body": "No sec.gov results were supplied for SNOW, so no filings are cited.",
           "tone": null
         }
       ],
       "sources": [
         {
-          "title": "Snowflake Q3 Earnings Call - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-q3-earnings-call-details-140000201.html"
-        },
-        {
-          "title": "Snowflake Stock Rebounds - Benzinga",
+          "title": "Snowflake Stock Rebounds: What's Driving the Move? \u2014 Benzinga",
           "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63972984/snowflake-stock-rebounds-whats-driving-the-move"
         },
         {
-          "title": "Snowflake Earnings Review - Morningstar",
-          "url": "https://www.morningstar.com/stocks/snowflake-earnings-review-shares-fell-despite-strong-revenue-growth-expanding-margins"
+          "title": "Snowflake Q3 earnings: product revenue up 45% to $1.68B \u2014 Stock Titan",
+          "url": "https://www.stocktitan.net/news/SNOW/snowflake-reports-financial-results-for-the-third-quarter-of-fiscal-ddl6hqg15r56.html"
         },
         {
-          "title": "Snowflake Just Proved Why It Is One of the Best AI Stocks - Globe and Mail",
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9147245/snowflake-just-proved-why-it-is-one-of-the-best-ai-stocks-to-buy-in-december-this-is-where-the-stock-will-be-in-2027"
+          "title": "Snowflake (SNOW) Deepens Its AI Cloud Reach \u2014 Simply Wall St",
+          "url": "https://simplywall.st/stocks/us/software/nyse-snow/snowflake/news/snowflake-snow-deepens-its-ai-cloud-reach"
         },
         {
-          "title": "Snowflake Stock: Business Model, AI, News and Key Risks - Admiral Markets",
+          "title": "My Thoughts on $SNOW Q3 \u2014 Instagram",
+          "url": "https://www.instagram.com/p/DgfQMOngJ3P"
+        },
+        {
+          "title": "Snowflake (SNOW) Stock Forecast and Price Target \u2014 MarketBeat",
+          "url": "https://www.marketbeat.com/stocks/NYSE/SNOW/forecast"
+        },
+        {
+          "title": "Snowflake Stock: Business Model, AI, News and Key Risks \u2014 Admiral Markets",
           "url": "https://admiralmarkets.com/education/articles/shares/snowflake-stock"
-        },
-        {
-          "title": "Snowflake (SNOW) - Moomoo",
-          "url": "https://www.moomoo.com/stock/SNOW-US"
         }
       ],
       "data_metrics": [
         {
           "label": "Close",
-          "value": "279.39",
+          "value": "265.00",
           "tone": "neutral"
         },
         {
           "label": "Day change",
-          "value": "-4.40%",
+          "value": "-5.15%",
           "tone": "negative"
         },
         {
           "label": "RSI 14",
-          "value": "45.47",
+          "value": "40.73",
           "tone": "neutral"
         },
         {
           "label": "SMA 20",
-          "value": "282.57",
+          "value": "280.89",
           "tone": "neutral"
         },
         {
           "label": "SMA 50",
-          "value": "306.11",
+          "value": "304.57",
           "tone": "neutral"
         },
         {
           "label": "SMA 200",
-          "value": "252.83",
+          "value": "253.29",
           "tone": "neutral"
         },
         {
@@ -632,6 +656,6 @@
   ],
   "sections": [],
   "tables": [],
-  "footer": "This is analysis based only on the supplied research rows, not investment advice. It does not recommend buying or selling any security. No sec.gov filing links were present in the supplied results.",
-  "generated_at": "Dec 11, 2026 8:03 AM EST"
+  "footer": "This is analysis based only on supplied research rows and carried columns (close, change_pct, signal, patterns), not investment advice; it does not recommend buying or selling any security. No sec.gov URLs were present in the supplied results.",
+  "generated_at": "Dec 14, 2026 8:03 AM EST"
 }
